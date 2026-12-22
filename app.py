@@ -47,10 +47,18 @@ st.header("🪨 Asteroid Details")
 
 st.write("Enter the asteroid properties below to predict its PHA status and diameter.")
 
-# Load asteroid dataset
-data = pd.read_csv(
-    os.path.join(project_path, "pha_dataset.csv")
-)
+# Load asteroid dataset from Hugging Face
+@st.cache_data
+def load_asteroid_data():
+
+    dataset_url = "https://huggingface.co/datasets/Sundareyy/planetary-asteroids-dataset/resolve/main/pha_dataset.csv"
+
+    data = pd.read_csv(dataset_url)
+
+    return data
+
+
+data = load_asteroid_data()
 
 # Check the 29 model input features
 feature_columns = classification_preprocessor.feature_names_in_
