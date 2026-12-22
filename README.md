@@ -96,3 +96,9 @@ python -m streamlit run app.py
 ## Project Status
 
 Machine Learning model development and local Streamlit application testing have been completed. Final verification and deployment are in progress.
+
+## Live Streamlit Application
+
+The project is deployed using Streamlit Cloud.
+
+[Click here to open Planetary Defense Analytics App](https://planetary-asteroids-project-gci5c8yrsyxybzev7e4jvn.streamlit.app/)
